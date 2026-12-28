@@ -45,6 +45,8 @@ A self-directed learning project completed during my internship at Huiying Medic
 
 *Gradio web demo (`src/image_classification_app.py`) on an external test X-ray. Not for clinical use.*
 *Image: Vivek Pai, [Radiopaedia.org](https://radiopaedia.org/cases/pleural-effusion-7), CC BY-NC-SA 3.0.*
+This case has both a pleural effusion and apical fibrotic changes; the model ranks pulmonary fibrosis first and
+pleural effusion second, showing the limits of single-label classification.
 
 ## Repository structure
 ```
