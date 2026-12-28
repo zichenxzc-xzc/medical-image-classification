@@ -8,7 +8,7 @@ A self-directed learning project completed during my internship at Huiying Medic
 
 ## Overview
 - **Task:** single-label image classification, 15 classes (14 findings + normal)
-- **Data:** VinDr-CXR converted from detection labels: 13,500 train / 1,500 val images. Each image is labeled by its **first** annotated findings; images with no findings are "normal"
+- **Data:** VinDr-CXR converted from detection labels: 13,500 train / 1,500 val images. Each image is labeled by its **first** annotated finding; images with no findings are "normal"
 - **Model:** YOLOv8n-cls (ImageNet-pretrained), 224x224, SGD, lr0=0.01, 50 epochs
 - **Training time:** 22 min on a single GPU
 
