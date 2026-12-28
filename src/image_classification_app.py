@@ -2,7 +2,7 @@
 import gradio as gr
 from ultralytics import YOLO
 
-# load trained model (weights included after training with src/train.py first)
+# load trained model (weights not included in this repo; train with src/train.py first)
 model = YOLO('weights/best.pt')
 
 # display names for the training folder names
